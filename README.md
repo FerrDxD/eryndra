@@ -12,6 +12,10 @@ What makes it fast is what it refuses to do: **zero discovery cost.** The comman
 shapes live in `references/commands.md`, so a revision spends no calls reading a
 catalogue, and no calls probing whether a shape can hold children.
 
+<p align="center">
+  <img src="assets/eryndra-banner.jpg" alt="Eryndra - Revision Operator" width="100%">
+</p>
+
 | File | Goes to | What it is |
 |---|---|---|
 | `skills/eryndra/SKILL.md` | `<config>/skills/eryndra/SKILL.md` | The skill: six hard rules, engine laws, procedure, budget, report |
