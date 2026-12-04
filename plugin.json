@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "eryndra",
+  "version": "1.0.0",
+  "description": "Apply a FigCraft audit's numbered FIX block to a design, and nothing else: zero discovery cost, a fidelity contract per item, and a bounded report.",
+  "author": {
+    "name": "Maulana Ferdi",
+    "url": "https://github.com/FerrDxD"
+  },
+  "homepage": "https://github.com/FerrDxD/eryndra",
+  "repository": "https://github.com/FerrDxD/eryndra",
+  "license": "Apache-2.0",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "figcraft",
+    "design-system",
+    "atomic-design",
+    "ui"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "eryndra",
+  "version": "1.0.0",
+  "description": "eryndra - a FigCraft revision operator: applies an audit's numbered FIX block to a design, and nothing else. Zero discovery cost, a fidelity contract per item, and a bounded report. Ships with the Agetha revision agent.",
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "claude-code",
+    "opencode",
+    "cursor",
+    "codex",
+    "gemini",
+    "figcraft",
+    "design-review",
+    "revision",
+    "audit-remediation"
+  ],
+  "license": "Apache-2.0",
+  "author": "Maulana Ferdi",
+  "homepage": "https://github.com/FerrDxD/eryndra",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FerrDxD/eryndra.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FerrDxD/eryndra/issues"
+  },
+  "bin": {
+    "eryndra-install": "bin/install.js"
+  },
+  "files": [
+    "bin/install.js",
+    "skills",
+    "agents",
+    ".claude-plugin",
+    ".codex-plugin",
+    ".agents",
+    "assets",
+    "plugin.json",
+    "README.md",
+    "CONTRIBUTING.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "install:local": "node bin/install.js",
+    "install:agent": "node bin/install.js --agent-only",
+    "verify": "node bin/install.js --verify",
+    "uninstall": "node bin/install.js --uninstall",
+    "dry": "node bin/install.js --dry-run",
+    "test": "node bin/install.js --dry-run --dest ./.smoke"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "eryndra",
+  "interface": {
+    "displayName": "eryndra"
+  },
+  "plugins": [
+    {
+      "name": "eryndra",
+      "version": "1.0.0",
+      "description": "Apply a FigCraft audit's numbered FIX block to a design, and nothing else: zero discovery cost, a fidelity contract per item, and a bounded report.",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

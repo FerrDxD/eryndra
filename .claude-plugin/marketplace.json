@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "eryndra",
+  "description": "Atomic-design build system for FigCraft — foundation tokens, components, pages, light/dark themes, and a verification gate.",
+  "owner": {
+    "name": "Maulana Ferdi",
+    "url": "https://github.com/FerrDxD"
+  },
+  "plugins": [
+    {
+      "name": "eryndra",
+      "version": "1.0.0",
+      "source": {
+        "source": "github",
+        "repo": "FerrDxD/eryndra"
+      },
+      "description": "Apply a FigCraft audit's numbered FIX block to a design, and nothing else: zero discovery cost, a fidelity contract per item, and a bounded report.",
+      "homepage": "https://github.com/FerrDxD/eryndra",
+      "license": "Apache-2.0",
+      "keywords": [
+        "skills",
+        "agent-skills",
+        "figcraft",
+        "design-system",
+        "atomic-design",
+        "ui"
+      ]
+    }
+  ]
+}
